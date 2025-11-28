@@ -14,7 +14,7 @@ from flask_jwt_extended import create_access_token, get_jwt_identity, jwt_requir
 # --- KONFIGURÁCIÓ ---
 DB_NAME = "sajatadatbazis"
 DB_USER = "mart"
-DB_PASS = "martinka101A?"
+DB_PASS = "mart"
 DB_HOST = "localhost"
 DB_PORT = "5432"
 
